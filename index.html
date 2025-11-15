@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      
+      
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />   
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+      
+    <script src="https://code.jquery.com/jquery-3.1.1.js"></script>
+  
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+  
+</head>
+<link rel="stylesheet" href="Gindex.css" />
+
+
+<link href="/path/to/material-icons/iconfont/material-icons.css" rel="stylesheet">
+
+<script src="https://code.jquery.com/ui/1.11.4/jquery-ui.min.js"></script>
+
+        <title>CryptText</title>
+    </head>
+    <body>
+    
+<section id="logIn_andOthers">
+<!--  Log in page -->
+          <div class="logIn_parent">
+      
+      <div class="logIn_container">
+        
+        <div class="logIn_intro">
+          
+          <div>
+            <div style="display:flex;align-items:center;justify-content:center">
+            <img src="vaultLogo(2).png" class="logo">
+            <span style="margin-left:5px;font-weight:bolder">
+              <span style="color:#1ce;#fff;font-weight:bolder" > Crypt</span><span style="color:white;#00996">Text</span>
+              </span>
+            </div>
+          
+          <p style="font-size:11px">Multi Layered Security • End-to-End Encryption</p>
+        </div>
+        
+      </div>
+      
+      <hr style="margin-top:-5px;margin-bottom:5px" />
+    
+        <div class="logIn_circles" >
+          
+          <i class="fa fa-circle" style="color:#1de"></i>
+          <i class="fa fa-circle"></i>
+          <i class="fa fa-circle"></i>
+          <i class="fa fa-circle"></i>
+          
+        </div>
+        
+        <div class="login_signupSelect">
+          <span class="signUp_header">Sign Up</span>
+      
+         <a href="#sinIn_main" style="text-decoration:none;color:white;opacity:0.5" class="logIn_header">Log in</a>  
+          
+          
+        </div>
+        
+      <div class="signUp_container" style="width:90%;height:273.7px;padding:0 10px;overflow:hidden;position:relative;">
+     
+     <div class="logIn_main">
+        <div class="logIn_mainContent">
+          
+          <p >Display Name</p>
+          
+          <label style="margin-top:-5px" > <input class="logIn_name" type="text" placeholder="John Doe" /> </label>
+          
+          <p class="logIn_nameError" style='color:#f9b;margin-top:0'> Name must be at least 3 in length </p>
+          
+           <p>Mobile Number</p>
+           
+          <div class="logIn_mainContent_number" >
+            <span>
+             
+            <input class="logIn_cntryCode" type="tel" placeholder="+234" maxlength="3"/>
+            
+              </span>
+           
+           <label>
+              <input class="logIn_phoneNumber" type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder=" 903 3130 780" maxlength=11/> 
+              </label>
+      </div>
+      
+<p class="logIn_cntryCodeError logIn_error" style='color:#fb9;margin-top:0;'> Country code value must be 3 </p>
+
+       <p class="logIn_phoneError logIn_error" style='color:#f9b;margin-top:0'> phone number not correct</p>
+          
+              
+          <p id="logIn_phoneOutline" style="color:grey;margin-top:10px"><i class="fa fa-phone fa-flip-horizontal" aria-hidden="true"></i> Primary authentication method</p>
+      
+      </div>  
+        
+          
+         <label class="logIn_mainContent_email" >
+           <span class="logIn_mainContent_emailSpan"><i class="fa fa-circle logIn_mainContent_emailSpan_i" style="border:1px solid #555;border-radius:50%;width:12px;height:12px;display:flex;justify-content:center;align-items:center"></i></span>
+           <span>
+           Add Email (optional • can add later)
+           </span>
+         </label> 
+         
+         <div style="width:250px;background:rgba(23,67,67,0.3);padding:10px;border-radius:6px;font-size:13px;color:white;opaity:0.5;width:100%;display:flex;justify-content:space-between;align-items:center;transform:scale(0.85);margin-left:-28.5px;margin-bottom:15px">
+               <span>
+               <i class="fa fa-shield"> </i> CryptText Max Encryption
+               </span>
+                       <div class="logIn_dummySwitch" style="width:43px;height:23px;border-radius:13px;border:1px solid #eee;display:flex;align-items:center;padding:0 3px;position:relative;">
+              <span style="width:15px;height:15px;border-radius:50%;background:white;position:absolute;left:5px;"></span>
+            </div>
+              
+               </div>
+
+</div>   
+
+    <div id="logIn_mainContent_Next_target">
+      
+      <div class="logIn_mainContent" style="height:273.7px">
+          
+          <p>OTP</p>
+          
+          <label style="display:flex;justify-content:center" class="logIn_otp"> <input type="tel" placeholder="1"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          <input type="tel" placeholder="2" id="0"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          <input type="tel" placeholder="3" id="1"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          <input type="tel" placeholder="4" id="2"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          <input type="tel" placeholder="5" id="3"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          <input type="tel" placeholder="6" id="4"  style="width:6vw;height:6vw;border-radius:1.7vw;border:2px solid rgba(100,180,230,0.3); margin-right:5px;text-align:center" maxlength="1"/>
+          
+          
+          
+          </label>
+          <p style="color:grey;margin-top:0"> <i class="fa fa-circle" style="color:#4f5"></i> We sent a code to 0903 313 0780</p>
+        
+  <main class="logIn_emailContainer">
+          <p>Email</p>
+          
+          <label style="margin-top:0"> <input type="email" placeholder="someone@example.com" /> </label>
+   </main>       
+          
+           <p style="magin-bottom:0"> <i ></i>Password</p>
+           
+          <div class="logIn_mainContent_password">
+
+           <label>
+              <input class="logIn_password" type="password"  placeholder=" 903 3130 780" /> 
+              <i id="signUp_pswdShow_toggle" class="fa fa-eye-slash" aria-hidden="true" style="color:white;display:inline;font-size:12px"></i>
+              </label>
+          </div>
+              
+          <p style="color:grey;margin-top:0"> Min. 12 characters</p>
+      
+      </div>  
+      
+    </div>
+    
+    <br />
+    
+     <div id="logIn_biometricContainer">
+      
+      <div class="logIn_mainContent" style="height:273.7px">
+          
+    <div style="width:75vw;padding:10px;display:flex;justify-content:center;align-items:center;margin:0;margin-top:25px"> 
+    
+    <i class="fa fa-fingerprint" style="font-size:65px;color:#cce"></i>
+  
+  </div>
+  
+  <p style="color:#555;text-align:center;margin-top:0;width:80vw">Touch the fingerprint sensor</p>
+  
+  <br />
+   <center style="color:#5ac;width:75vw;padding:10px;">Fingerprint Verified 🔹</center>
+    
+    
+          
+
+
+
+
+
+      </div>  
+      
+    </div>
+    
+    <br />
+    
+     <div id="signIn_main" style="width:90%;height:273.7px;padding:30px 10px;overflow:hidden;position:relative">
+
+<div class="logIn_mainContent">
+        <p>Mobile Number</p>
+           
+          <div class="logIn_mainContent_number">
+            <span>
+              <input id="signIn_mainCntry_code" type="tel" style="width:40px;" placeholder="+234"  maxlength="3"/>
+              </span>
+           
+           <label>
+              <input id="signIn_mainNumber" type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder=" 903 3130 780" maxlength="11"/> 
+              </label>
+          </div>
+        
+                   <p style="margin-bottom:0">Password</p>
+           
+          <div class="logIn_mainContent_password signIn_pswd">
+
+           <label>
+              <input id="signIn_mainPswd" type="password"  placeholder=" 903 3130 780" /> 
+              <i id="signIn_pswdShow_toggle" class="fa fa-eye-slash" style="color:white;display:inline"></i>
+              </label>
+          </div>
+        </div>
+      </div>
+      
+    
+    
+               
+  </div>
+              
+        <a id="logIn_mainContent_Next" class="logIn_mainContent_Next" style="text-decoration:none;outline:none;color:white">
+           <div >Next </div>
+        </a>
+
+        <a id="logIn_biometric" class="logIn_mainContent_Next" style="text-decoration:none;outline:none;color:white;display:none">
+           <div >Start Biometric Verification</div>
+        </a>        
+        
+         <a id="logIn_start" class="logIn_mainContent_Next" style="text-decoration:none;outline:none;color:white;display:none">
+           <div > Get Started </div>
+        </a>        
+        
+         
+         <div class="logIn_outro">
+           
+           <p >Security Features:</p>
+           
+           <span>SMS OTP</span>
+           <span>E-2-E Encryption</span>
+           <span>Biometric Login</span>
+           <span>Data Privacy & Control</span>
+           <span>Control chat sharing</span>           
+           
+         </div>
+         
+
+        </div>
+        </div>
+      
+
+
+
+
+        <section class="newGroup_container">
+            
+        <div id="intro" > 
+        
+        <div style="font-weight:bolder;margin-left:3px;display:flex;align-items:center"><span style="color:#5632f6" >Crypt</span><span style="color:cyan;#008996;margin-right:5px">Text </span>  <img style="width:20px;height:20px;border:0;border-radius:50%" src="vaultLogo(2).png" /></div>
+        
+        <span style="color:white;" class="fa fa-bars"></span></div>
+            
+   <!--creating group -->
+   
+   <div class="your_new_groups">
+     
+    <button class="groups_invites chat"><i class="fa fa-user"></i>Chat</button>
+       
+
+    <!--   <button class="discover_groups notification"><i class="fa fa-bell"></i>Notification</button>-->
+       
+      
+       
+       </div>
+   
+  
+   <div class="groupsScroll_cont">
+     
+     
+        <div class="groupsForYou_cont" style="margn-top:-10px;">
+     
+ <!--      <span style="color:grey;font-weight:bolder;margin-left:10px;font-size:13px;magin-bottom:5px"><small>Start an encrypted conversation with a verified contact</small>
+       <hr/>
+       </span>-->
+       <br />
+  
+       <label style="width:90vw;height:40px;borer:2px solid );position:relative;display:flex;align-items:center;margin-left:10px;border-radius:15px;padding:0 5px;color:grey;background:rgba(100,180,200,0.1);margin-top:-5px" ><i class="fa fa-search" style="margin-left:10px" ></i> <input id="searchConversation" type="text" placeholder=" Search Conversation..." style="border:0;outline:none;height:30px;width:80%;background:transparent;padding:0 10px;color:white" /></label>
+       <br />
+       
+<!--     <div class="groupsForYou">
+   
+   <div class="cG_cImg_cont"><img src="vaultLogo(2).png" />
+   </div>
+       
+       <div class="cG_senderCont">
+           <div style="display:flex;justify-content:space-between"><span style="color:white" >CryptText Bot</span><span style="color:cyan;#008996"></span> <span style="font-size:13px">10:15 AM</span></div>
+               
+               <span alternate class="cG_senderMsg_preview">Welcome to a new revolution of data privacy </span> 
+               <span id="newMsg_alert"></span>
+        
+       </div>
+   
+   </div>  
+   
+          <div class="groupsForYou">
+   
+   <div class="cG_cImg_cont"><img src="vaultLogo.png" />
+   </div>
+       
+       <div class="cG_senderCont">
+           <div ><span style="color:cyan" >Vault</span><span style="color:#5232f6;#008996">Trace</span></div>
+               
+               <span alternate class="cG_senderMsg_preview">Welcome to a new revolution of data privacy </span>
+        
+       </div>
+   
+   </div>  
+-->
+   </div>  
+  
+
+   
+   
+        <div class="newChat_page" id="newChat_page" style="position:absolute;width:100vw;background:white;height:80vh;top:0;left:0;margin:0;">
+
+<div style="position:absolute;width:100vw;background:rgba(8,17,35,0.9);display:flex;justify-content:center;align-items:center;height:80vh;top:0;left:0;margin:0">
+
+      <div class="newChat_parent">
+      
+      <div id="newChat_parentIntro">
+         <span style="font-weight:bolder;"> <i class="fa fa-user" style="display:inline-block"></i> New Encrypted Chat <br /> <small style="font-size:10px;color:#eec;margin-left:15px;font-family:'calibri';font-weight:lighter;opacity:0.6">Start an encrypted conversation with a verified contact</small></span> </div>
+         
+      <span id="newChat_parentCancel" style="position:absolute;top:5px;right:5px;width:15px;height:15px;border-radius:50%;text-align:center;padding:5px;font-size:15px;display:flex;align-items:center;justify-content:center;transform:rotate(45deg);color:#fff;" class="fa fa-plus" onick="windw.history.go(-1)"></span>
+      
+      <div id="newChat_search"> <p style="font-size:12px;color:;font-weight:bolder;">Search Contacts </p>
+         <label id="newChat_label"> <i class="fa fa-search" style="margin-left:5px"> </i> <input id="newChat_input" type="text" placeholder="Search by name..." style="border:0;outline:none;background:transparent;color:white"/></label>
+         </div>
+        
+             <div style="width:250px;background:rgba(23,67,67,0.3);padding:10px;border-radius:6px;font-size:13px;color:white;opaity:0.5;width:100%;display:flex;justify-content:space-between;align-items:center;transform:scale(0.85);margin-left:-28.5px">
+               <span>
+               <i class="fa fa-shield"> </i> CryptText Max encryption
+               </span>
+                       <div class="dummySwitch" style="width:43px;height:23px;border-radius:13px;border:1px solid #eee;display:flex;align-items:center;padding:0 3px;position:relative;">
+              <span style="width:15px;height:15px;border-radius:50%;background:white;position:absolute;left:5px;"></span>
+            </div>
+              
+               </div>
+               
+         
+         <hr/>
+    
+    <div id="newChat_contact">
+       <label ><i class="fa fa-users"> </i> <span>All Contacts</span> </label> <span id="newChat_contactAmt" style="background:rgba(23,67,67,0.3);width:15px;height:15px;text-align:center;border-radius:50%;padding:5px">5</span>
+    </div>
+        
+        <div id="newChat_contactList" class="newChat_contactList">
+          
+
+          
+          <div id="newChat_contactuser" class="contactUser"> 
+          
+          <span style="position:relative"><img src="vaultLogo.png" style="width:33px;height:33px;border-radius:50%"/> </span> <span style="margin-left:10px" > <span style="color:#1ce;"  class="contactName"> <span class="contact_Name">CryptText Bot... </span><span id="contactNumber" style="display:none">09033130780</span> </span><br /> <span style="color:grey">Online</span>
+          </span>
+          </div>
+          
+        
+        
+          <div id="newChat_contactuser" class="contactUser"> 
+          
+          <span><img src="vaultLogo.png" style="width:33px;height:33px;border-radius:50%"/> </span> <span style="margin-left:10px" > <span style="color:#1ce;"id="contactName" class="contactName">Mich. Jones... <span id="contactNumber" style="display:none">08094916102</span> </span><br /> <span style="color:grey">Online</span>
+          </span>
+          </div>      
+          
+          <div id="newChat_contactuser" class="contactUser"> 
+          
+          <span><img src="vaultLogo.png" style="width:33px;height:33px;border-radius:50%"/> </span> <span style="margin-left:10px" > <span style="color:#1ce;" id="contactName" class="contactName" class="contactName">Samoral Damx... <span id="contactNumber" style="display:none">07045773321</span> </span><br /> <span style="color:grey">Offline</span>
+          </span>
+          </div>       
+          
+           <div id="newChat_contactuser" class="contactUser"> 
+          
+          <span><img src="vaultLogo.png" style="width:33px;height:33px;border-radius:50%"/> </span> <span style="margin-left:10px" > <span style="color:#1ce;" id="contactName" class="contactName">Samoral Damx... <span id="contactNumber" style="display:none">09125663321</span> </span><br /> <span style="color:grey">Offline</span>
+          </span>
+          </div>    
+          
+           <div id="newChat_contactuser" class="contactUser"> 
+          
+          <span><img src="vaultLogo.png" style="width:33px;height:33px;border-radius:50%"/> </span> <span style="margin-left:10px" > <span style="color:#1ce;" id="contactName" class="contactName">Samoral Damx... <span id="contactNumber" style="display:none">08129216671</span> </span><br /> <span style="color:grey">Offline</span>
+          </span>
+          </div>    
+          
+        
+       
+         <div id="dummy_contactList" style="color:white;display:none;"> No Contacts Found ☄️ </div>
+        </div>  
+         
+      </div>
+
+</div>
+
+   </div>
+   
+   
+<!--    <div class="yourCreatedGroup_container">
+   <div class="yourCreatedGroup">
+   
+   <div class="cG_cImg_cont"><img src="vaultLogo(2).png" />
+   </div>
+       
+       <div class="cG_senderCont">
+           <div ><span style="color:white" >Crypt</span><span style="color:white;#008996">Text</span> Bot</div>
+               
+               <span alternate class="cG_senderMsg_preview">Welcome to a new revolution of data privacy </span>
+        
+       </div>
+   
+   </div>     
+   </div>           
+        -->    
+            
+            
+ 
+ <div class="newGrp_btn">Create a new group</div>   
+            
+   <div class="cN_Wrap">
+        
+           <a id="grpAnchor" href="#newChat_page">
+    <i class="fa fa-plus"></i></a>
+    
+      <a href="#lockedGroup_Interface">
+    <i class="fa fa-lock"></i></a>
+    
+      <a href="#pinnedGroup_Interface">
+    <i class="fa fa-thumb-tack"></i></a>
+    
+       <a href="#searchGroup_Interface">
+    <i class="fa fa-search"></i></a>
+    
+    
+       </div>  
+<div class="createNew_group" style="">
+  <i class="fa fa-plus" ></i>
+
+</div>    </section>
+
+
+    <div id="createGroup_Interface" class="createGroup_Interface" style="">
+      
+      <header style="color:white;padding:10px"><i class="fa fa-arrow-left"style="margin-left:5px;" onClick="window.history.go(-1)"></i> <span style="margin-left:10px">New Group</span></header>
+      <hr >
+        <div id="create">
+      
+      <div style="display:flex;justify-content:space-between;position:relative;width:90vw">
+          <br />
+         <div > <img id="dummyGrp_img" src="vaultLogo.png" />
+         </div>
+        <br />
+          <label id="createGI_TxtArea">
+   <input placeholder="Group Name"/>
+         </label>
+   
+   <br />
+   </div>
+   
+  <br />
+  
+  <p style="color:grey;width:100vw"><b style="margin-left:10px;">Quick Settings</b></p>
+   
+   <br />
+       <div class="quickSettings">
+         
+         <p style="margin-left:10px"> <div style="display:flex;justify-content:space-between;color:white;">
+           <div style="margin-left:10px"> Disappearing Messages <i class="fa fa-eraser"></i>
+           </div>
+      
+      <!-- switch -->     
+        <div style="width:43px;height:23px;border-radius:13px;border:1px solid #eee;display:flex;align-items:center;padding:0 3px;position:relative;" class="dummySwitch">
+              <span style="width:15px;height:15px;border-radius:50%;background:white;position:absolute;right:5px;"></span>
+            </div>
+           
+           </div>
+           
+           <div style="color:grey;margin-left:10px;font-size:13px"><small>Set timer for self destructive messages</small></div>
+         </p>
+         
+         <br />
+           <p style="margin-left:10px">
+             
+              <div style="display:flex;justify-content:space-between;color:white;">
+            
+             <div style="font-weight:bolder;margin-left:10px;display:flex;align-items:center"><span style="color:#5632f6" >Crypt</span><span style="color:cyan;#008996">Text </span> <span style="margin-left:5px">Max</span>  <img style="width:20px;height:20px;border:0;border-radius:50%" src="vaultLogo(2).png" /></div>
+        
+        <!-- switch -->     
+        <div class="dummySwitch" style="width:43px;height:23px;border-radius:13px;border:1px solid #eee;display:flex;align-items:center;padding:0 3px;position:relative;">
+              <span style="width:15px;height:15px;border-radius:50%;background:white;position:absolute;left:5px;"></span>
+            </div>
+            
+             </div>
+             
+             <div style="color:grey;margin-left:10px;font-size:14px"><small>For maximum chat security and data protection
+             </small>
+             </div>
+         </p>
+         
+            <br />
+           <p style="margin-left:10px">
+             
+              <div style="display:flex;justify-content:space-between;color:white;margin-left:10px">
+            
+               <span>Group Permissions</span>
+             
+             <i class="fa fa-gear"></i>
+             
+             </div>
+             
+             <div style="color:grey;margin-left:10px;font-size:14px"><small>Control the group
+             </small>
+             </div>
+         </p>
+       </div>
+   
+ <br />
+ 
+   <p style="color:grey;width:100vw"><b style="margin-left:10px;">Selected Members: 9</b></p>
+   
+<div class="selectedMembers" >
+  
+    <div style="padding:10px;color:white;text-align:center;width:60px;dislay:;"><img id="selectedMembers_pic" src="j.jpg" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+       
+        <div style="padding:10px;color:white;text-align:center;width:60px;"><img id="selectedMembers_pic" src="vaultLogo.png" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+    
+        <div style="padding:10px;color:white;text-align:center;width:60px;"><img id="selectedMembers_pic" src="vaultLogo.png" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+    
+        <div style="padding:10px;color:white;text-align:center;width:60px;display:;"><img id="selectedMembers_pic" src="DCIM/jj/ceo.jpg" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+  
+        <div style="padding:10px;color:white;text-align:center;width:60px;display:;"><img id="selectedMembers_pic" src="vaultLogo.png" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+          <div style="padding:10px;color:white;text-align:center;width:60px;display:;"><img id="selectedMembers_pic" src="cf3e1b2f14964c3e84b37e7a4ce299da.jpg" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+            <div style="padding:10px;color:white;text-align:center;width:60px;display:;"><img id="selectedMembers_pic" src="newchtGpack/7.png" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+    
+            <div style="padding:10px;color:white;text-align:center;width:60px;display:;"><img id="selectedMembers_pic" src="newchtGpack/5.png" /><p style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:60px;text-align:center"><small >Samoral Damx adeyemi</small></p>
+    
+    </div>
+    
+</div>
+        
+  
+  <div id="createGrp" style="position:absolute;bottom:5px; right:5px;padding:10px;background:#1135f1;color:white;width:25px;height:25px;display:flex;justify-content:center;align-items:center;border-radius:10px;">
+    <i class="fa fa-check"></i>
+  </div>
+
+    
+    </div>
+    <br />
+    <div class="joinGI" style="text-align:center;display:none;">
+  
+  <textarea id="joinGI_Textarea"></textarea>
+        
+        <br />
+        <br />
+        
+     <button id="back_GI" style="color:blue;background:transparent;border:0;">Back</button>   <button id="joined_GI" style="background:transparent;border:0;color:yellow">Join</button>
+    </div>
+        </div>
+            
+      <div id="pinnedGroup_Interface" class="pinnedGroup_Interface">
+     
+     <h1 > Groups You Pinned</h1>  
+     <hr>   
+      </div>
+      
+            <div id="lockedGroup_Interface" class="lockedGroup_Interface">
+     
+     <h1 > Groups You Locked</h1>  
+     <hr>   
+      </div>
+      
+      
+    <div id="searchGroup_Interface" class="searchGroup_Interface">
+     <div style="width:95vw;border-radius:10em;background:#115; padding:10px;">
+      <textarea class="sG_I_txtarea" placeholder="search group"></textarea>
+      </div>
+    </div>
+ </section>
+ 
+ <main id="reshareMain">
+
+ <div class="chtG_clientMsg_label" id="reshareMsg">
+ </div>
+ 
+ <br />
+
+ <div id="reshareCont" style="padding:10px;background:#eee;border-radius:8px">
+   
+   <div > <p style="margin-top:0;display:flex;justify-content:space-between">Ade reshared your post to Bola <b style="color:grey;font-size:12px">12:51 AM</b> </p>
+   <div style="display:flex;justify-content:space-between;"> <span style="padding:5px;border:1px solid #cce;"> Take Down</span>  <span style="padding:5px;border-radius:8px;border:1px solid #cce;"> Lock</span></div>
+   </div>
+   
+   <hr >
+
+   <div > <p style="margin-top:0;display:flex;justify-content:space-between">Ade reshared your post to Bola <b style="color:grey;font-size:12px">12:51 AM</b> </p>
+   <div style="display:flex;justify-content:space-between;"> <span style="padding:5px;border:1px solid #cce;"> Take Down</span>  <span style="padding:5px;border-radius:8px;border:1px solid #cce;"> Lock</span></div>
+   </div>
+   </div>
+
+</main>
+
+ 
+ 
+      <!--   <script src="/socket.io/socket.io.js"></script>  
+          -->
+<script src="pollSubmit.js"></script>
+
+          
+<script src="createChat.js"></script>
+
+        <script>
+//window.history.clear();    
+    // var socket = io();
+ localStorage.clear()    
+var storedLogin_details =JSON.parse(localStorage.getItem("storedLogin_details")) || {}   
+     
+       createNew_group = $(".createNew_group") 
+       
+   $(".groupsScroll_cont").scroll(()=>{
+     console.log($(".groupsScroll_cont").scrollLeft())
+     if ($(".groupsScroll_cont").scrollLeft() >= 304) {
+       
+    
+       $(".groups_forYou").addClass("groups_forYah");
+       
+     $(".groups_forYah").css("color","cyan");
+     }
+     else {
+       $(".groups_forYou").removeClass("groups_forYah");
+      $(".groups_forYou").css({"color":"white"});
+     }
+  if($(".groupsScroll_cont"). scrollLeft() >= 608){
+    
+   $(".groups_forYou").removeClass("groups_forYah");
+    $(".discover_groups").addClass("groups_forYah");
+    $(".groups_invites").css("color","white");
+    $(".groups_forYou").css({"color":"white"});
+  }   
+  
+  else {
+    $(".discover_groups").removeClass("groups_forYah");
+    $(".discover_groups").css({"color":"white"});
+  }
+ if($(".groupsScroll_cont"). scrollLeft()>=912) {
+     $(".discover_groups").removeClass("groups_forYah");
+   }
+     
+   
+   
+ if($(".groupsScroll_cont"). scrollLeft() > 757) {
+     setTimeout(()=>{
+     $(".groupsScroll_cont").scrollLeft(0);
+     },400)
+ }
+ if($(".groupsScroll_cont"). scrollLeft()<=0){
+   $(".discover_groups").removeClass("groups_forYah");
+   $(".groups_invites").addClass("groups_forYah");
+     $(".groups_invites").css({"color":"cyan"});
+    
+    
+     
+ }
+   else {
+
+    
+     $(".groups_invites").removeClass("groups_forYah");
+  
+    $(".groups_invites").css({"background":"transparent","color":"white"});
+   }
+   })   
+   
+   //groups select click
+
+$(".groups_forYou").on("click",() =>{
+  
+  $(".groups_forYou").css("background","yellowgreen");
+  $(".groupsScroll_cont").scrollLeft (304);
+  $(".groups_invites").css("background","transparent");
+  
+  
+})
+   
+  $(".discover_groups").on("click",() =>{
+  
+  $(".discover_groups").css("background","white");
+  $(".groupsScroll_cont").scrollLeft (608);
+  $(".groups_invites").css("background","transparent");
+  $(".groups_forYou").css("background","transparent");
+})
+   
+   
+  $(".groups_invites").on("click",() =>{
+  
+  $(".groups_invites").css("background","yellowgreen");
+  
+  $(".groupsScroll_cont").scrollLeft (0);
+  
+  $(".discover_groups").css("background","transparent");
+  $(".groups_forYou").css("background","transparent");
+})
+      
+   
+   createNew_group.hover(()=>{
+     
+$(".cN_Wrap").slideToggle(500);
+   
+   })
+   
+   $(".createGroup_Interface").dblclick(()=>{
+     
+     $(".createGroup_Interface").toggleClass("createGroup_Interface_toggle")
+     //.css("background","rgba"+"("+"0,0,0.1,0.7"+")");
+   })
+   
+   $("#createdGI").click(()=>{
+ 
+    if($("#createGI_TxtArea").val()!=="") {
+ var groupsForYou = $('<div class="groupsForYou"></div>');
+   
+  var cG_cImg_cont = $('<div class="cG_cImg_cont"></div>');
+  
+  var cG_cImg_contImage = $('<img src="data:image/jpeg;base64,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" />');
+       
+       cG_cImg_cont.append(cG_cImg_contImage);
+       
+  var cG_senderName = $('<div class="cG_senderName">damolaadeyemi19@gmail.com</div>');
+           
+      
+       
+ var cG_senderCont =$('<div class="cG_senderCont"></div>');
+ 
+  var cG_name = $('<div class="cG_name"></div>');
+       
+     
+       cG_name.text($("#createGI_TxtArea").val())
+ 
+ var  cG_senderMsg_preview = $(' <marquee alternate class="cG_senderMsg_preview">Welcome to a new revolution of data privacy </marquee>');
+ 
+ cG_senderCont.append(cG_name,"<br />",cG_senderMsg_preview);
+ 
+ groupsForYou.append(cG_cImg_cont,cG_senderName,cG_senderCont)
+      
+      $(".groupsForYou_cont").append("<br />",groupsForYou)  
+    }
+    
+   })
+   
+   
+         //  $(".newGroup_container").css({"height":screen.height})
+           //,"height":screen.height})"
+   
+   
+   
+   // create group script
+   
+  $("#createGrp").click((e)=>{
+    e.preventDefault();
+    if($("#createGI_TxtArea input").val().trim().length!==0) {
+    
+       var grpMsg = $(`<div class="groupsForYou"><div class="cG_cImg_cont"><img src="${$("#dummyGrp_img").attr("src")}" />
+   </div>        <div class="cG_senderCont">
+           <div style="display:flex;justify-content:space-between"><span style="color:white" >${$("#createGI_TxtArea input").val()}</span><span style="color:cyan;#008996"></span> <span style="font-size:13px">10:15 AM</span></div>
+               
+               <span alternate class="cG_senderMsg_preview">Welcome to a new revolution of data privacy </span> 
+               <span id="newMsg_alert"></span>
+        
+       </div>
+   </div>`)
+   
+   $(".yourCreatedGroup_container").append(grpMsg)
+      
+     window.history.go(-1)
+      
+    }
+  
+  else {
+    $("#createGI_TxtArea").css({"border-color":"#f11345","transition-duration":".5s"})
+  }  
+    
+    
+  })
+    
+    $("#createGI_TxtArea input").keyup(function(){
+      if($(this).val().trim().length==0) {
+        $(this).parent().css("border-color","white")
+      }
+      
+      else {
+        $(this).parent().css("border-color","blue")
+      }
+    })
+           
+   
+   $(".dummySwitch").click(function(){
+     
+  
+    if($(this).children("span").css("left")==5+"px") {
+      
+     $(this).children("span").css('left',"30px").addClass("toggle")
+    $(this).css({"background":"#4567f1","border-color":"#13f145"})
+    }
+    
+    else {
+      $(this).children().css("left","5px")
+          $(this).css({"background":"transparent","border-color":"white"})
+    }
+     
+     
+   }) 
+     
+ 
+ var state;    
+ 
+ $("#email").keyup(function(){
+   
+var isEmail = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test($(this).val());
+if (!isEmail) {
+  $(".emailAuth").show()
+    $(".emailAuth").css("color","#13f145")
+    $(".emailAuth").html("<i class='fa fa-phone'></i> We will send you an OTP to verify your contact")
+    state = false;
+}
+
+else {
+  $(".emailAuth").text("Supported Email Format")
+  $(".emailAuth").css("color","#13f145")
+  state = true
+}
+
+ })
+
+
+
+  
+  
+  $("#pswdShow_toggle").click(function() {
+    
+    if($(this).attr("class")=="fa fa-eye-slash") {
+      $(this).attr("class","fa fa-eye");
+      $(this).parent().children("label").children("input").attr("type","text")
+    }
+    
+    else {
+      $(this).attr("class","fa fa-eye-slash");
+      $(this).parent().children("label").children("input").attr("type","password")
+    }
+    
+    
+  })
+
+
+  
+  
+   
+  
+    var groupSwipeX_down;
+var groupSwipeY_down;
+
+   $(".groupsForYou_cont").on("touchstart",(e)=>{
+
+ groupSwipeX_down = e.touches[0].clientX;
+ 
+ groupSwipeY_down = e.touches[0].clientY
+  
+  
+})
+
+ $(".groupsForYou_cont").on("touchmove",function idFxn(e) {
+   
+  if(!groupSwipeX_down || !groupSwipeY_down) {
+    return;
+  }
+   
+ var groupSwipeX_up = e.touches[0].clientX;
+ 
+var groupSwipeY_up = e.touches[0].clientY;
+
+var xDiff = groupSwipeX_down - groupSwipeX_up;
+
+var yDiff = groupSwipeY_down- groupSwipeY_up
+
+if(Math.abs(xDiff) > Math.abs(yDiff)) {
+ 
+ if(xDiff<0) {}
+ 
+else  {}
+
+}
+
+else {
+  if (yDiff>0) {
+    $(".your_new_groups").hide(500)
+  }
+
+else {
+     $(".your_new_groups").show(500)
+}
+}
+
+   
+ }) 
+     
+  $(".logIn_dummySwitch").click(function(){
+     
+  
+    if($(this).children("span").css("left")==5+"px") {
+      
+     $(this).children("span").css('left',"30px").addClass("toggle")
+    $(this).css({"background":"#4567f1","border-color":"#13f145"})
+    }
+    
+    else {
+      $(this).children().css("left","5px")
+          $(this).css({"background":"transparent","border-color":"white"})
+    }
+     
+     
+   }) 
+   
+   $("#signUp_pswdShow_toggle,#signIn_pswdShow_toggle").click(function() {
+    
+    if($(this).attr("class")=="fa fa-eye-slash") {
+      $(this).attr("class","fa fa-eye");
+      $(this).siblings("input").attr("type","text")
+    }
+    
+    else {
+      $(this).attr("class","fa fa-eye-slash");
+      $(this).siblings("input").attr("type","password")
+    }
+    
+    
+  })
+   
+   
+  $(".logIn_otp").children("input").on("keyup",function(){
+  
+var eq = $(this).attr("placeholder")
+
+  if($(this).val().length>=1) {
+    
+  $(this).parent().children("input").eq(eq).focus();
+  
+}
+
+else if($(this).val().length<=0)  {
+  
+  var a = parseInt($(this).attr("id"))
+
+  
+  $(this).parent().children("input").eq(a).focus();
+}
+
+
+
+}) 
+
+   
+   $("#logIn_mainContent_Next").click(function() {
+     
+ if($(".logIn_name").val().length >=3 && $(".logIn_name,.logIn_cntryCode,.logIn_phoneNumber").val().trim().length!==0 && $(".logIn_cntryCode").val().length==3 && $(".logIn_phoneNumber").val().length >= 10) {
+  
+  $(".logIn_main").hide();
+  $("#logIn_mainContent_Next_target").show()
+  
+   // $(this).attr("href","#logIn_mainContent_Next_target")
+
+$("#logIn_mainContent_Next").hide();    
+  $("#logIn_biometric").show().css("background","#51a")
+     
+     $(".logIn_circles i").eq(1).css("color","#1de")
+  
+// $(".signUp_container").scrollTop(250)     
+     
+  /*   setInterval(()=>{
+       
+       if($("#logIn_mainContent_Next_target").css("display") == "none" && $("#logIn_biometricContainer").css("display") == "none"  && $("#signIn_main").css("display")=="none") {
+      
+    $("#logIn_mainContent_Next").show() 
+        
+     $("#logIn_biometric").hide()
+         
+         $(".logIn_circles i").eq(1).css("color","white")
+    
+   $(".signUp_container").scrollTop(0)    
+
+       }
+       
+     })
+     
+   */
+   
+ } 
+ 
+ else {
+
+if($(".logIn_name").val().length < 3) {
+    
+     $(".logIn_name").parent().css("margin-top","-10px")
+     
+   $(".logIn_name").parent("label").css("border","1px solid #f9b")
+  
+   $(".logIn_nameError").show()
+ }
+
+   if($(".logIn_cntryCode").val().length < 3) {
+    
+     $(".logIn_cntryCode").parent().parent().css("margin-top","-10px")
+   $(".logIn_cntryCode").parent("span").css("border","1px solid #fb9")
+   $("#logIn_phoneOutline").hide()
+   $(".logIn_cntryCodeError").show()
+ }
+ 
+ if($(".logIn_phoneNumber").val().length < 10) {
+    
+     $(".logIn_phoneNumber").parent().parent().css("margin-top","-10px")
+   $(".logIn_phoneNumber").parent("label").css("border","1px solid #f9b")
+   $("#logIn_phoneOutline").hide()
+   $(".logIn_phoneError").show()
+ }
+ 
+
+
+
+
+
+ 
+   }
+   
+    $(".logIn_name").on("keyup",function() {
+   if ($(this).val().length >= 3) {
+     
+$(".logIn_nameError").hide(500)
+
+$(this).parent().css("border","0")
+
+   }
+   
+  else {
+    $(".logIn_nameError").show(500)
+    $(this).parent().css("border","1px solid #fb9")
+  } 
+ }) 
+  
+ $(".logIn_cntryCode").on("keyup",function() {
+   if ($(this).val().length > 0) {
+     
+$(".logIn_cntryCodeError").hide(500)
+
+$(this).parent().css("border","0")
+
+   }
+   
+ else {
+   $(".logIn_cntryCodeError").show(500)
+   
+  $(this).parent().css("border","1px solid #fb9")
+   
+ }  
+   
+ })     
+   
+ $(".logIn_phoneNumber").on("keyup",function() {
+   if ($(this).val().length > 0) {
+     
+$(".logIn_phoneError").hide(500)
+
+$(this).parent().css("border","0")
+
+   }
+   
+  else {
+    $(".logIn_phoneError").show(500)
+    
+    $(this).parent().css("border","1px solid #f9b")
+  } 
+ }) 
+   
+
+   
+ })
+ 
+ $("#logIn_biometric").click(function() {
+  
+if(!$("#signIn_main").is(":hidden")) {
+  
+if($("#signIn_mainCntry_code").val()==storedLogin_details[0].cntryCode && $("#signIn_mainNumber").val()==storedLogin_details[0].phoneNum && $("#signIn_mainPswd").val()==storedLogin_details[0].pswd) {
+  
+  $(".logIn_parent").hide();
+   $(".newGroup_container").show()
+  
+}
+
+else {
+  alert(storedLogin_details[0].cntryCode)
+  alert("incorrect password or phone number")
+  
+}
+
+}
+
+else {
+   
+ //  $(this).attr("href","#logIn_biometricContainer")
+   
+
+   
+  $("#logIn_biometric,.logIn_otp").hide() 
+   //.hide();
+
+$("#logIn_start").show();
+
+
+
+     $(".logIn_circles i").eq(2).css("color","#1de")
+   
+
+ /*    setInterval(()=>{
+
+       if( $("#logIn_mainContent_Next_target").css("display")=="block" && $("#logIn_biometricContainer").css("display") == "none" && $("#signIn_main").css("display") == "none") {
+
+$("#logIn_biometric").show()
+$("#logIn_start").hide()
+         $(".signUp_container").scrollTop(250)
+         $(".logIn_circles i").eq(2).css("color","white")
+       }
+       
+     })
+  */ 
+ 
+  
+}  
+})
+   
+   $(".logIn_mainContent_emailSpan_i").on("click",function(){
+     
+     if($(this).hasClass("logIn_mainContent_emailSpan_i_colored")) {
+       $(this).removeClass("logIn_mainContent_emailSpan_i_colored")
+  $(".logIn_emailContainer").hide()
+     }
+     
+     else {
+       $(this).addClass("logIn_mainContent_emailSpan_i_colored")
+  $(".logIn_emailContainer").show()
+     }
+     
+
+   })
+   
+   $(".logIn_header").click(function() {
+  
+  
+     $(this).css({"background":"rgba(100,180,230,0.1)"})
+    
+    $(this).css({"color":"white"})
+    
+    $(".signUp_header").css({"background":"transparent","color":"#555"})
+    
+    $("#logIn_biometric").show().css("background","#51a")
+    $("#logIn_mainContent_Next,#logIn_start").hide()
+    
+  $(".signUp_container").scrollTop($(".signUp_container")[0].scrollHeight)
+  
+   
+/*setInterval(()=>{
+  
+  if($("#signIn_main").is(":hidden") && $("#logIn_biometricContainer").is(":hidden") && $("#logIn_mainContent_Next_target").css("display")=="block") {
+
+    $(".logIn_header").css({"background":"transparent"})
+    
+    $(".logIn_header").css({"color":"#555"})
+    $(".signUp_header").css({"background":"rgba(100,180,230,0.1)","color":"white"})
+    
+//  $(".signUp_container").scrollTop(0)  
+  
+  $("#logIn_biometric").show()
+    $("#logIn_mainContent_Next").hide()
+    $("#logIn_start").hide()
+    
+  }
+  
+  if($("#signIn_main").is(":hidden") && $("#logIn_biometricContainer").is(":hidden") && $("#logIn_mainContent_Next_target").css("display")=="none") {
+
+    $(".logIn_header").css({"background":"transparent"})
+    
+    $(".logIn_header").css({"color":"#555"})
+    $(".signUp_header").css({"background":"rgba(100,180,230,0.1)","color":"white"})
+    
+  $(".signUp_container").scrollTop(0)  
+  
+  $("#logIn_biometric").hide()
+  $("#logIn_start").hide()
+    $("#logIn_mainContent_Next").show()
+    
+  }
+  
+  if($("#signIn_main").is(":hidden") && $("#logIn_biometricContainer").css("display")=="block" && $("#logIn_mainContent_Next_target").css("display")=="none") {
+
+    $(".logIn_header").css({"background":"transparent"})
+    
+    $(".logIn_header").css({"color":"#555"})
+    $(".signUp_header").css({"background":"rgba(100,180,230,0.1)","color":"white"})
+    
+
+  $("#logIn_biometric").hide()
+  $("#logIn_start").show()
+    $("#logIn_mainContent_Next").hide()
+    
+  }
+  
+  
+  
+  
+})
+*/
+})
+/*
+$(window).on("popstate",function(){
+
+
+ if($("#logIn_mainContent_Next_target").css("display") == "none" && $("#logIn_biometricContainer").css("display") == "none"  && $("#signIn_main").css("display")=="block" && $("#newChat_page").is(":hidden")) {
+   
+ 
+ $(".signUp_container").scrollTop(250)
+
+ }  
+ 
+ 
+ else if(!$(".newGroup_container").is(":hidden") && $(".cN_Wrap").is(":hidden") && $(".newChat_page").is(":hidden")) {
+   $(".newGroup_container").hide();
+   $(".logIn_parent").show()
+ }
+ 
+ else if(!$(".newGroup_container").is(":hidden") && $(".cN_Wrap").is(":hidden") && !$(".newChat_page").is(":hidden")) {
+   $(".createNew_group").show();
+    
+    $(".newGrp_btn").hide()
+ }
+
+ 
+
+
+})
+*/
+  
+  $("#logIn_start").click(function() {
+ 
+
+
+
+   
+ 
+$(".logIn_parent").hide();
+   $(".newGroup_container").show()
+  
+//  socket.emit("userName_counter",{"name":$(".logIn_name").val(), "phoneNum":$(".logIn_phoneNumber").val()});  
+
+   
+//storedLogin_details.push({"name":$(".logIn_name").val(),"phoneNum":$(".logIn_phoneNumber").val(),"cntryCode":$(".logIn_cntryCode").val(),"pswd":$(".logIn_password").val()})
+
+localStorage.setItem("storedLogin_details",JSON.stringify(storedLogin_details));
+
+
+
+  })
+  
+  
+  
+  $("#grpAnchor").click(function() {
+    $(".createNew_group").hide();
+    
+    $(".newGrp_btn").css("display","flex")
+    
+  })
+  
+  $("#newChat_input").on("keyup",function(){
+      
+  var value = $(this).val().toLowerCase();
+ 
+  
+  
+  
+  
+
+
+  $(".contactUser").filter(function(){
+  
+
+ 
+
+    return $(this).children("span").siblings("span").children(".contactName").text().toLowerCase().indexOf(value)===-1
+  }).hide(100)
+  
+  $(".contactUser").filter(function(){
+  
+  
+    return $(this).children().siblings().children(".contactName").text().toLowerCase().indexOf(value)!==-1
+    
+  
+   
+  }).show(100)
+  
+
+    setTimeout(()=>{
+
+console.log($(".contactUser").children("span").siblings("span").children(".contactName:visible").length)
+    
+  if(($(".contactUser").children("span").siblings("span").children(".contactName:visible")).length <=0) {
+  
+  $("#newChat_contactList").removeClass("newChat_contactList").addClass("newChat_contactList_toggle")
+  
+    
+$("#dummy_contactList").show();
+
+
+
+  }
+  
+  else {
+    
+  $("#newChat_contactList").removeClass("newChat_contactList_toggle").addClass("newChat_contactList")
+  
+    $("#dummy_contactList").hide()
+  }
+
+})
+
+
+      
+      
+    })
+  
+  
+  
+  
+    
+    
+
+ 
+  $("#searchConversation").on("keyup",function(){
+      
+  var value = $(this).val().toLowerCase();
+ 
+  
+  
+  
+  
+
+
+  $(".groupsForYou").filter(function(){
+  
+
+ 
+
+    return $(this).children().children(".contactName").text().toLowerCase().indexOf(value)===-1
+  }).hide(100)
+  
+  $(".groupsForYou").filter(function(){
+  
+  
+    return $(this).children().children(".contactName").text().toLowerCase().indexOf(value)!==-1
+    
+  
+   
+  }).show(100)
+  
+
+  /*  setTimeout(()=>{
+
+console.log($(".contactUser").children("span").siblings("span").children(".contactName:visible").length)
+    
+  if(($(".contactUser").children("span").siblings("span").children(".contactName:visible")).length <=0) {
+  
+  $("#newChat_contactList").removeClass("newChat_contactList").addClass("newChat_contactList_toggle")
+  
+    
+$("#dummy_contactList").show();
+
+
+
+  }
+  
+  else {
+    
+  $("#newChat_contactList").removeClass("newChat_contactList_toggle").addClass("newChat_contactList")
+  
+    $("#dummy_contactList").hide()
+  }
+
+},100)
+
+*/
+      
+      
+    })
+  
+var reshareCounter =0;  
+  setInterval(()=>{
+ 
+    $("#reshareCont").append(`   <hr >
+
+   <div > <p style="margin-top:0;display:flex;justify-content:space-between">user${reshareCounter} reshared your post to Bola <b style="color:grey;font-size:12px">12:51 AM</b> </p>
+   <div style="display:flex;justify-content:space-between;"> <span style="padding:5px;border:1px solid #cce;"> Take Down</span>  <span style="padding:5px;border-radius:8px;border:1px solid #cce;"> Lock</span></div>
+   </div>`)
+  
+ reshareCounter++; 
+    
+  },5000)  
+
+$("#newChat_parentCancel").click(function(){
+  
+  $("#newChat_page,.newGrp_btn").hide();
+  
+})
+    
+        </script>
+        
+        
+    </body>
+</html>
